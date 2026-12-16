@@ -1,0 +1,183 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kape Corner</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+
+  <header>
+    <nav class="navbar">
+  <svg width="36" height="36">
+    <circle cx="18" cy="18" r="18" fill="#E8590C"/>
+    <rect x="18" y="12" width="14" height="13" rx="2" fill="white"/>
+    <circle cx="24" cy="17" r="3.5" fill="none" stroke="white" stroke-width="2.5"/>
+    <rect x="7" y="26" width="16" height="2" rx="1" fill="white"/>
+  </svg>
+
+      <a href="#menu">Menu</a>
+      <a href="#specials">Specials</a>
+      <a href="#find">Find Us</a>
+      <a class="cta" href="#book">Book a Table</a>
+    </nav>
+
+      <div id="hero">
+      <h1>Kape Corner</h1>
+      <p class="tagline">Your corner for good coffee.</p>
+      <p id="open"></p>
+      <button onclick="alert('Call us at 090602880226 to order')">Order Now</button>
+    </div>
+  </header>  
+    
+  <main class="grid">
+    <section class="card wide" id="story">
+      <h2>The Story Behind Us</h2>
+        <p>We love trying coffee shops, so we built our own. Kape Corner is our cozy corner for good coffee and good company.</p>
+      <img class="image" src="images/Untitled Design.png" alt="Kapeng Durog">
+    </section>
+
+    <section class="card tall" id="specials">
+      <h2>Today's Special</h2>
+      <p> <strong>Pancake</strong> <del>$10</del> <ins>$5</ins> </p>
+      <p>Try our <mark>new</mark> <em>Almond Croissant.</em> Grab it while it lasts.</p>
+    <article>
+      <h3>Almond Croissant Day</h3>
+      <p>Posted <time datetime="2026-12-15">December 15</time></p>
+    <figure>
+      <img class="almond-croissant" src="images/croissant variety.png" alt="croissant">
+      <figcaption>A Selection of Croissants for Every Craving</figcaption>
+    </figure>
+    </article>
+    </section>
+
+    <section class="card">
+      <h2 id="menu">Menu</h2>
+      <p>
+        <img src="images/croissant.png" alt="almond croissant">
+        <img src="images/pancake.png" alt="pancake">
+        <img src="images/latte.png" alt="latte">
+      </p>
+      <table>
+        <tr><th>Item</th><th>Price</th></tr>
+        <tr><td>&#129374;  Pancake Stack <span class="tag">New</span>  </td><td>$5</td></tr>
+        <tr><td>&#x1F950; Almond Croissant <span class="tag">New</span> </td><td>$10</td></tr>
+        <tr><td>&#9749; Cappuccino <span class="tag vegan">Vegan</span></td><td>$4</td></tr>
+        <tr><td>&#129360; Plain Croissant </td><td>$5</td></tr>
+        <tr><td>&#9749; Triple Espresso Latte </td><td>$12</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>What our Guests Say</h2>
+      <p>
+        <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+        <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+        <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+        <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+        <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+      </p>
+      <blockquote>"The Almond Croissant is the best thing I've eaten all month. Warm, flaky, and not too sweet. The cozy corner by the window is where I'll be every weekend."</blockquote>
+      <p>Maria S.</p>
+
+      <p>
+        <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+        <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+        <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+        <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+        <svg width="20" height="20"><polygon points="10,1 4,19 19,7 1,7 16,19" fill="#E8590C" /></svg>
+      </p>
+      <blockquote>"We came for the coffee and stayed for the atmosphere. Friendly staff, a calm space, and a latte that was exactly right. It's now our go-to spot for catching up."</blockquote>
+      <p>Natalia L. <cite>Tabelog</cite></p>
+    </section>
+
+    <section class="card">
+      <h2 id="hours">Business Hours</h2>
+      <dl>
+        <dt>Monday to Friday</dt>
+        <dd>7:00 to 20:00</dd>
+        <dt>Saturday and Sunday</dt>
+        <dd>8:00 to 15:00 </dd>
+      </dl>
+      <p>Follow us on <a href="#" target="_blank">Instagram</a></p>
+    </section>
+
+    <section class="card">
+      <h2 id="find">Find Us</h2>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.791222520028!2d120.99254587362088!3d14.55392837822049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c9a918a5c5c3%3A0xbd3c8412d613664!2sTrium%20Square!5e0!3m2!1sen!2sph!4v1797331434683!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </section>
+
+    <section class="card wide">
+      <h2>Questions</h2>
+      <details open>
+        <summary>What types of coffee do you serve?</summary>
+        <p>We offer espresso, cappuccino, latte, americano, and other freshly brewed coffee selections.</p>
+      </details>
+      
+      <details>
+        <summary>Can I order food for takeaway?</summary>
+        <p>Absolutely! You can order your favorite drinks and pastries to enjoy wherever you like.</p>
+      </details>
+
+      <details>
+        <summary>What payment methods do you accept?</summary>
+        <p>We accept cash, credit cards, debit cards, and selected e-wallet payments 
+          for your convenience.</p>
+      </details>
+
+      <details>
+        <summary>Do you accept reservations?</summary>
+        <p>Yes, certainly! Please fill out our reservation form to book your table.</p>
+      </details>
+    </section>
+
+      <aside>
+        <h2>Free Wifi</h2>
+        <p>The password is <kbd>KapeCorner2026</kbd></p>
+      </aside>
+
+    <section class="card full" id="book">
+      <h2>Book a Table &#127860;</h2>
+      <form action="/action_page.php">
+        <fieldset>
+          <legend>Your details</legend>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <label for="day">Day</label>
+          <input type="date" id="day" name="day">
+          <label for="time">Time</label>
+          <input type="time" id="time" name="time">
+        </fieldset>
+        <label for="guests">Guests</label>
+        <input type="number" id="guests" name="guests" min="1" max="8" value="2">
+        <p>Do you have a preffered sitting area?</p>
+        <label><input type="radio" name="seat" value="inside" checked>Inside</label>
+        <label><input type="radio" name="seat" value="terrace">On the Terrace</label>
+        <label><input type="checkbox" name="celebration">Celebrating a special occasion?</label>
+        <label for="notes">Additional Requests</label>
+        <textarea id="notes" name="notes" rows="3"></textarea>
+        <input type="submit" value="Book my Table">
+      </form>
+    </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Roselyn Eugenio. A practice project built with HTML and CSS.</p>
+      <p>Based on a <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">W3Schools</a> tutorial.</p>
+    </footer>
+      
+
+      <script>
+        const hour = new Date().getHours();
+        if (hour >= 7 && hour < 17) {
+          document.getElementById("open").innerHTML = "We are now open."; 
+        } else {
+          document.getElementById("open").innerHTML = "Closed now. See you tomorrow!";
+        }
+      </script>
+  </body>
+  </html>
